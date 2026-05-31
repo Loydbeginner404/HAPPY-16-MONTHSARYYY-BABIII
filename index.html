@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>16th Monthsary Surprise 🤍</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen">
+
+    <div class="lockCard">
+
+        <h1>🤍 Monthsary Surprise 🤍</h1>
+
+        <p>The day we became us forever 🤍</p>
+
+        <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter Password">
+
+        <button onclick="checkPassword()">
+            UNLOCK 🤍
+        </button>
+
+        <p id="errorText"></p>
+
+    </div>
+
+</div>
+
+<!-- HEART SCREEN -->
+<div id="envelopeScreen">
+
+    <div
+    class="envelope"
+    onclick="openEnvelope()">
+        🤍
+    </div>
+
+    <h2>Tap My Heart Babiii 🤍</h2>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="wrapper">
+
+    <div class="card">
+
+        <h1 class="mainTitle">
+            Happy 16th Monthsary 🤍
+        </h1>
+
+        <div class="photoBox">
+
+            <div class="photo">
+
+                <img class="slide active" src="babiii1.jpeg">
+
+                <img class="slide" src="babiii2.png">
+
+                <img class="slide" src="babiii3.jpeg">
+
+                <img class="slide" src="babiii4.jpeg">
+
+                <img class="slide" src="babiii.jpeg">
+
+                <img class="slide" src="babiii5.png">
+
+                <img class="slide" src="babiii6.jpeg">
+
+                <img class="slide" src="babiii8.jpeg">
+
+                <div
+                class="caption"
+                id="caption">
+                </div>
+
+                <div
+                class="counter"
+                id="counter">
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="message">
+
+            <h2 id="title"></h2>
+
+            <p id="text"></p>
+
+        </div>
+
+        <div class="controls">
+
+            <button onclick="prevSlide()">
+                ⬅ PREV
+            </button>
+
+            <button onclick="nextSlide()">
+                NEXT ➡
+            </button>
+
+            <button onclick="showFinal()">
+                SURPRISE 🤍
+            </button>
+
+            <button onclick="toggleMusic()">
+                🎵 MUSIC
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FINAL MESSAGE -->
+<div id="final">
+
+    <div class="finalCard">
+
+        <h1>
+            🤍 HAPPY 16TH MONTHSARY 🤍
+        </h1>
+
+        <p id="typewriter"></p>
+
+        <button onclick="closeFinal()">
+            BACK
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+
+    <source
+    src="blue_musicaldown.com_1780192720.mp3"
+    type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
